@@ -1,0 +1,17 @@
+{
+  "number": 467,
+  "name": "customer-support-forecast",
+  "title": "Customer Support Forecast",
+  "niche": "support queue prioritization with reasons",
+  "target_user": "support managers",
+  "primary_skill": "React state management",
+  "secondary_skills": "Forecast, validation, documentation, privacy-aware sample data",
+  "stack": "web",
+  "kind": "web",
+  "workflow": "fit a reproducible baseline trend to historical records for support queue prioritization with reasons.",
+  "input_data": "time-indexed records",
+  "expected_output": "forecast table and error metrics",
+  "uniqueness": "Domain customer-support addresses support queue prioritization with reasons; workflow forecast uses a different input and output from every other domain-workflow pair.",
+  "domain_index": 47,
+  "workflow_index": 7
+}
